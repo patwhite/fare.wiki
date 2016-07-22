@@ -3,8 +3,8 @@ It's difficult to make a scalable,
 When you should use Fare:
 
 1. Pokemon Go style games
-    a. High numbers of NPC'sp wandering around, HIGH numbers of location based queries. Not much state.
-    b. Heavy read / almost no writes
+    1. High numbers of NPC'sp wandering around, HIGH numbers of location based queries. Not much state.
+    2. Heavy read / almost no writes
 
 2. Geocaching style locations
     a. 50/50 read, writes
