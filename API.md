@@ -31,6 +31,7 @@ PUT /worlds/<id>/<type>     Add new randomly spawning item to the world
     }
 
 PUT /worlds/<id>/<type>     Add new spawner
+
     {
         "spawn": {
             "type": "spawner",
