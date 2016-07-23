@@ -19,3 +19,8 @@ When you should use Fare:
 4. Location based chat apps
     1. Either emergent or placed nexuses
 
+
+#### Ideas
+1. Database of POI
+2. Digital map representation
+3. 
