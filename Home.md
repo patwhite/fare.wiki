@@ -1,5 +1,7 @@
 The problem we're trying to solve:
-It's difficult to make a scalable, 
+
+It's difficult to make a horizontally scalable location based platform.
+
 When you should use Fare:
 
 1. Pokemon Go style games
