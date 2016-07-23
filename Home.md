@@ -12,4 +12,8 @@ When you should use Fare:
 
 3. Simulations
     1. Think game of life on steroids. Programmable worlds where creatures interact
-    2. Low read / writes, heavy comoputation
+    2. Low read / writes, heavy computation
+
+4. Location based chat apps
+    1. Either emergent or placed nexuses
+
