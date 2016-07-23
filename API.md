@@ -2,12 +2,14 @@ GET /worlds    List all worlds in cluster
 
 GET /worlds/<id>/  Get details on particular world
 PUT /worlds/<?id> Create new world
+
     {
         "name": "Earth20",
     }
 
 
 PUT /worlds/<id>/<type>     Add new singelton actor to the world
+
     {
         "spawn": {
             "name": "Cool Place",
@@ -20,6 +22,7 @@ PUT /worlds/<id>/<type>     Add new singelton actor to the world
     }
 
 PUT /worlds/<id>/<type>     Add new randomly spawning item to the world
+
     {
         "spawn": {
             "type": "random",
